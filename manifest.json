@@ -1,0 +1,11 @@
+{
+	"id": "bases-content-repurpose",
+	"name": "Bases Content Repurpose",
+	"version": "1.0.0",
+	"minAppVersion": "1.13.4",
+	"description": "Plan and track articles repurposed into newsletters, threads, and videos in Bases.",
+	"author": "Michael Lip",
+	"authorUrl": "https://github.com/theluckystrike",
+	"fundingUrl": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=690565",
+	"isDesktopOnly": false
+}
